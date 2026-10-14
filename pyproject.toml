@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "groundmodel"
+version = "0.5.0"
+description = "Ground model and cut & fill engine for the excavation module"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "pandas>=2.0",
+    "matplotlib>=3.7",
+    "openpyxl>=3.1",
+    "Pillow>=9.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+api = ["fastapi>=0.110", "uvicorn>=0.29"]   # optional: the stdlib server needs nothing extra
+terrain = ["rasterio>=1.3"]                 # optional: DEM fetch for a site with no survey
+                                            # (KML boundary parsing needs nothing extra)
+hardening = ["defusedxml>=0.7"]             # optional: used by io.kml when present
+
+[project.scripts]
+groundmodel = "groundmodel.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "tests"]

@@ -1,0 +1,2 @@
+A full run also writes an XYZ file for every stratum top, plus rockhead and
+groundwater. Only the existing-ground surface is kept in this sample pack.

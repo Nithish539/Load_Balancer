@@ -1,0 +1,278 @@
+{
+  "project": {
+    "id": "EW-01",
+    "site": "SITE-A",
+    "datumRL": 580.57,
+    "source": "SITE-A_TOPO_R3.dxf"
+  },
+  "areas": {
+    "plotM2": 66027.37,
+    "excavationM2": 62528.9,
+    "gridIntegratedM2": 62525.0,
+    "notExcavatedM2": 3498.47
+  },
+  "volumes": {
+    "totalCutM3": 627218.71,
+    "totalFillM3": 0.0,
+    "netM3": 627218.71,
+    "balance": "cut surplus",
+    "bulkedM3": 826080.92,
+    "belowWaterM3": 256882.69,
+    "unclassifiedM3": 37054.37,
+    "overExcavationM3": 0.0,
+    "byMaterialM3": {
+      "SOIL": 326640.54,
+      "SOFT_ROCK": 246664.0,
+      "HARD_ROCK": 16859.81
+    }
+  },
+  "levels": [
+    {
+      "Level": "B1",
+      "Formation RL (m)": 577.37,
+      "Depth below datum (m)": 3.2,
+      "Character": "mostly excavation (84% of the footprint in cut)",
+      "Area in cut (m\u00b2)": 52653.0,
+      "Area at/above ground (m\u00b2)": 9872.0,
+      "Cut to this level (m\u00b3)": 233867.4,
+      "This lift (m\u00b3)": 233867.4,
+      "Fill to this level (m\u00b3)": 6808.7,
+      "Rock in lift (m\u00b3)": 16820.3,
+      "Below water in lift (m\u00b3)": 13048.2,
+      "Unclassified in lift (m\u00b3)": 34610.9,
+      "Bulked lift (m\u00b3)": 294857.3,
+      "Max cut depth (m)": 7.63,
+      "Soft rock (m\u00b3)": 16820.3,
+      "Soil (m\u00b3)": 182436.2
+    },
+    {
+      "Level": "B2",
+      "Formation RL (m)": 574.17,
+      "Depth below datum (m)": 6.4,
+      "Character": "full excavation",
+      "Area in cut (m\u00b2)": 62525.0,
+      "Area at/above ground (m\u00b2)": 0.0,
+      "Cut to this level (m\u00b3)": 427138.7,
+      "This lift (m\u00b3)": 193271.3,
+      "Fill to this level (m\u00b3)": 0.0,
+      "Rock in lift (m\u00b3)": 85105.6,
+      "Below water in lift (m\u00b3)": 81709.2,
+      "Unclassified in lift (m\u00b3)": 1835.3,
+      "Bulked lift (m\u00b3)": 254356.4,
+      "Max cut depth (m)": 10.83,
+      "Hard rock (m\u00b3)": 9.6,
+      "Soft rock (m\u00b3)": 85096.0,
+      "Soil (m\u00b3)": 106330.4
+    },
+    {
+      "Level": "B3",
+      "Formation RL (m)": 570.97,
+      "Depth below datum (m)": 9.6,
+      "Character": "full excavation",
+      "Area in cut (m\u00b2)": 62525.0,
+      "Area at/above ground (m\u00b2)": 0.0,
+      "Cut to this level (m\u00b3)": 627218.7,
+      "This lift (m\u00b3)": 200080.0,
+      "Fill to this level (m\u00b3)": 0.0,
+      "Rock in lift (m\u00b3)": 161597.9,
+      "Below water in lift (m\u00b3)": 162125.3,
+      "Unclassified in lift (m\u00b3)": 608.1,
+      "Bulked lift (m\u00b3)": 276867.2,
+      "Max cut depth (m)": 14.03,
+      "Hard rock (m\u00b3)": 16850.2,
+      "Soft rock (m\u00b3)": 144747.7,
+      "Soil (m\u00b3)": 37874.0
+    }
+  ],
+  "levelGround": [
+    {
+      "Level": "B1",
+      "Entered as": "3.20 m below datum",
+      "Formation RL (m)": 577.37,
+      "Character": "mostly excavation (84% of the footprint in cut)",
+      "Area in cut (m\u00b2)": 52653.0,
+      "Area at/above ground (m\u00b2)": 9872.0,
+      "Mean cut depth (m)": 4.442,
+      "Max cut depth (m)": 7.63,
+      "Max fill depth (m)": 1.37
+    },
+    {
+      "Level": "B2",
+      "Entered as": "6.40 m below datum",
+      "Formation RL (m)": 574.17,
+      "Character": "full excavation",
+      "Area in cut (m\u00b2)": 62525.0,
+      "Area at/above ground (m\u00b2)": 0.0,
+      "Mean cut depth (m)": 6.831,
+      "Max cut depth (m)": 10.83,
+      "Max fill depth (m)": 0.0
+    },
+    {
+      "Level": "B3",
+      "Entered as": "9.60 m below datum",
+      "Formation RL (m)": 570.97,
+      "Character": "full excavation",
+      "Area in cut (m\u00b2)": 62525.0,
+      "Area at/above ground (m\u00b2)": 0.0,
+      "Mean cut depth (m)": 10.031,
+      "Max cut depth (m)": 14.03,
+      "Max fill depth (m)": 0.0
+    }
+  ],
+  "gridVolumes": {
+    "cellSizeM": 1.0,
+    "plotCells": 66025,
+    "excavationCells": 62525,
+    "byLevelAndSoil": [
+      {
+        "Level": "B1",
+        "Formation RL (m)": 577.37,
+        "Hard rock (m\u00b3)": 0.0,
+        "Soft rock (m\u00b3)": 16820.3,
+        "Soil (m\u00b3)": 182436.2,
+        "Below logged depth (m\u00b3)": 34610.9,
+        "Lift total (m\u00b3)": 233867.4
+      },
+      {
+        "Level": "B2",
+        "Formation RL (m)": 574.17,
+        "Hard rock (m\u00b3)": 9.6,
+        "Soft rock (m\u00b3)": 85096.0,
+        "Soil (m\u00b3)": 106330.4,
+        "Below logged depth (m\u00b3)": 1835.3,
+        "Lift total (m\u00b3)": 193271.3
+      },
+      {
+        "Level": "B3",
+        "Formation RL (m)": 570.97,
+        "Hard rock (m\u00b3)": 16850.2,
+        "Soft rock (m\u00b3)": 144747.7,
+        "Soil (m\u00b3)": 37874.0,
+        "Below logged depth (m\u00b3)": 608.1,
+        "Lift total (m\u00b3)": 200080.0
+      },
+      {
+        "Level": "TOTAL",
+        "Formation RL (m)": NaN,
+        "Hard rock (m\u00b3)": 16859.8,
+        "Soft rock (m\u00b3)": 246664.0,
+        "Soil (m\u00b3)": 326640.6,
+        "Below logged depth (m\u00b3)": 37054.3,
+        "Lift total (m\u00b3)": 627218.7
+      }
+    ]
+  },
+  "surfaces": {
+    "existingGround": {
+      "source": "survey / contours (5433 points, LINEAR triangulation)",
+      "min": 575.9999999999999,
+      "max": 585.0000000000001,
+      "mean": 580.9765144698779
+    },
+    "topOfSOIL": {
+      "source": "15 bore contacts",
+      "coverage": 1.0,
+      "min": 575.0003166078842,
+      "max": 584.7798887410413,
+      "mean": 580.3918498289332
+    },
+    "topOfSOFT_ROCK": {
+      "source": "15 bore contacts",
+      "coverage": 1.0,
+      "min": 571.000202428298,
+      "max": 580.7797227169436,
+      "mean": 575.182078197279
+    },
+    "topOfHARD_ROCK": {
+      "source": "15 bore contacts",
+      "coverage": 1.0,
+      "min": 562.6306291569613,
+      "max": 574.2797177687363,
+      "mean": 568.4934210910207
+    },
+    "rockhead": {
+      "source": "15 bores",
+      "min": 571.000202428298,
+      "max": 580.7797227169436,
+      "mean": 575.182078197279
+    },
+    "groundwater": {
+      "source": "15 bores",
+      "min": 570.500263246999,
+      "max": 580.2797549751009,
+      "mean": 575.0601009294629
+    }
+  },
+  "confidence": {
+    "meanBoreSpacingM": 57.07,
+    "areaM2": {
+      "high": 53985.0,
+      "medium": 7875.0,
+      "low": 665.0
+    },
+    "areaShare": {
+      "high": 0.863,
+      "medium": 0.126,
+      "low": 0.011
+    },
+    "cutVolumeM3": {
+      "high": 526947.6,
+      "medium": 91418.0,
+      "low": 8853.1
+    }
+  },
+  "validation": [
+    {
+      "severity": "warning",
+      "code": "layer_coverage",
+      "message": "BH2: profile stops at 16.0 m but the bore reached 16.2 m."
+    },
+    {
+      "severity": "warning",
+      "code": "layer_coverage",
+      "message": "BH5: profile stops at 13.0 m but the bore reached 13.2 m."
+    },
+    {
+      "severity": "warning",
+      "code": "layer_coverage",
+      "message": "BH11: profile stops at 16.0 m but the bore reached 16.2 m."
+    },
+    {
+      "severity": "warning",
+      "code": "layer_coverage",
+      "message": "BH14: profile stops at 13.0 m but the bore reached 13.2 m."
+    }
+  ],
+  "assumptions": [
+    "Calculation grid 1 m (62,525 cells inside the excavation boundary).",
+    "Existing ground surface from survey / contours (5433 points, LINEAR triangulation).",
+    "Interpolation: IDW (power 2, 8 neighbours).",
+    "Vertical sides assumed at the excavation boundary \u2014 batters and shoring are not modelled."
+  ],
+  "outputs": {
+    "excel": "/tmp/claude-0/sample/cutfill_report.xlsx",
+    "grid_plot_profile": "/tmp/claude-0/sample/grid/grid_soil_profile.csv.gz",
+    "grid_level_B1": "/tmp/claude-0/sample/grid/grid_volumes_B1.csv.gz",
+    "grid_level_B2": "/tmp/claude-0/sample/grid/grid_volumes_B2.csv.gz",
+    "grid_level_B3": "/tmp/claude-0/sample/grid/grid_volumes_B3.csv.gz",
+    "grid_summary": "/tmp/claude-0/sample/grid/volumes_by_level_and_soil.csv",
+    "revit_existing_ground": "/tmp/claude-0/sample/revit/existing_ground_points.csv",
+    "revit_top_of_soil": "/tmp/claude-0/sample/revit/top_of_soil_points.csv",
+    "revit_top_of_soft_rock": "/tmp/claude-0/sample/revit/top_of_soft_rock_points.csv",
+    "revit_top_of_hard_rock": "/tmp/claude-0/sample/revit/top_of_hard_rock_points.csv",
+    "revit_base_of_hard_rock": "/tmp/claude-0/sample/revit/base_of_hard_rock_points.csv",
+    "revit_rockhead": "/tmp/claude-0/sample/revit/rockhead_points.csv",
+    "revit_groundwater": "/tmp/claude-0/sample/revit/groundwater_points.csv",
+    "revit_ifc": "/tmp/claude-0/sample/revit/ground_model.ifc",
+    "revit_landxml": "/tmp/claude-0/sample/revit/ground_model.xml",
+    "revit_pyrevit_script": "/tmp/claude-0/sample/revit/create_toposolids.py",
+    "revit_readme": "/tmp/claude-0/sample/revit/README_revit.md",
+    "revit_origin": "782247.822,1431476.689",
+    "plan": "/tmp/claude-0/sample/figures/cut_depth_plan.png",
+    "volumes": "/tmp/claude-0/sample/figures/volume_by_level.png",
+    "confidence": "/tmp/claude-0/sample/figures/confidence_map.png",
+    "section_A": "/tmp/claude-0/sample/figures/section_AA.png",
+    "section_B": "/tmp/claude-0/sample/figures/section_BB.png",
+    "surfaces": "/tmp/claude-0/sample/surfaces"
+  }
+}
